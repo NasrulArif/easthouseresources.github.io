@@ -1,29 +1,1570 @@
 <!DOCTYPE html>
 <html lang="en">
-    <?php include_once "view/layout/head.php"; ?>
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="East House Resources Sdn. Bhd." />
+        <title>East House Resources Sdn. Bhd.</title>
+        <link href="css/styles.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link rel="icon" type="image/x-icon" href="assets/img/favicon_wh.png" />
+        <link rel="stylesheet" href="css/owl.carousel.min.css">
+        <link rel="stylesheet" href="css/owl.theme.default.min.css">
+        <script data-search-pseudo-elements defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/js/all.min.js" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.24.1/feather.min.js" crossorigin="anonymous"></script>
+    </head>
     <body>
         <div id="layoutDefault">
             <div id="layoutDefault_content">
                 <main>
-                    <?php include_once "view/layout/nav.php"; ?>
-                    
-                    <?php include_once "view/layout/home.php"; ?>
+                    <!-- nav -->
+                    <nav class="navbar navbar-marketing navbar-expand-lg bg-transparent navbar-dark fixed-top">
+                        <div class="container">
+                            <a class="navbar-brand" href="./">
+                                <img src="assets/img/logo_wh.png" alt="East House Resources Sdn. Bhd." style="width: 175px; height: 52px"/>
+                            </a>
+                            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><i data-feather="menu"></i></button>
 
-                    <?php include_once "view/layout/about.php"; ?>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <ul class="navbar-nav ml-auto mr-lg-5">
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#home">Home </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#about">About </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#services">Services </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#products">Products </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#works">Works </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#team">Team </a></li>
+                                    <li class="nav-item"><a class="nav-link text-white anch" href="#contact">Contact </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
 
-                    <?php include_once "view/layout/services.php"; ?>
+                    <!-- home -->
+                    <style>
+                      #scroll-container {
+                        overflow: hidden;
+                      }
 
-                    <?php include_once "view/layout/products.php"; ?>
+                      #scroll-text {
+                        -moz-transform: translateX(100%);
+                        -webkit-transform: translateX(100%);
+                        transform: translateX(100%);
 
-                    <?php include_once "view/layout/works.php"; ?>
+                        -moz-animation: my-animation 30s linear infinite;
+                        -webkit-animation: my-animation 30s linear infinite;
+                        animation: my-animation 30s linear infinite;
+                      }
 
-                    <?php include_once "view/layout/team.php"; ?>
+                      @-moz-keyframes my-animation {
+                        from { -moz-transform: translateX(100%); }
+                        to { -moz-transform: translateX(-100%); }
+                      }
 
-                    <?php include_once "view/layout/clients.php"; ?>
-                    
+                      @-webkit-keyframes my-animation {
+                        from { -webkit-transform: translateX(100%); }
+                        to { -webkit-transform: translateX(-100%); }
+                      }
+
+                      @keyframes my-animation {
+                        from {
+                            -moz-transform: translateX(100%);
+                            -webkit-transform: translateX(100%);
+                            transform: translateX(100%);
+                          }
+                        to {
+                          -moz-transform: translateX(-100%);
+                          -webkit-transform: translateX(-100%);
+                          transform: translateX(-100%);
+                        }
+                      }
+                    </style>
+
+                    <header id="home" class="page-header page-header-dark bg-img-cover overlay" style='background-image: URL(assets/img/oilrig_01_v1.jpg)'>
+                        <div class="page-header-content">
+                            <div class="container">
+                                <div class="row mb-10 mt-10">
+                                    <div class="col-xl-12 col-lg-10 text-right my-5 d-none d-lg-block">
+                                        <h2 class="text-white text-muted">East House Resources Sdn. Bhd.</h2>
+                                        <h1 class="page-header-title mb-5" style="font-family: fantasy; font-size: 4.5em;">Shaping Tomorrow's Technology Today</h1>
+                                    </div>
+                                    <div class="col-12 text-center d-block d-lg-none">
+                                        <h4 class="text-white text-muted">East House Resources Sdn. Bhd.</h4>
+                                        <h1 class="page-header-title mb-5" style="font-family: fantasy; font-size: 3.5em; text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.9);">Shaping Tomorrow's Technology Today</h1>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="svg-border-waves text-white pb-0 mb-0">
+                            <svg class="wave pb-0 mb-0" style="pointer-events: none" fill="currentColor" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 75">
+                                <defs>
+                                    <style>
+                                        .a { fill: none; }
+                                        .b { clip-path: url(#a); }
+                                        .d { opacity: 0.5; isolation: isolate; }
+                                    </style>
+                                    <clippath id="a"><rect class="a" width="1920" height="75"></rect></clippath>
+                                </defs>
+                                <title>wave</title>
+                                <g class="b"><path class="c" d="M1963,327H-105V65A2647.49,2647.49,0,0,1,431,19c217.7,3.5,239.6,30.8,470,36,297.3,6.7,367.5-36.2,642-28a2511.41,2511.41,0,0,1,420,48"></path></g>
+                                <g class="b"><path class="d" d="M-127,404H1963V44c-140.1-28-343.3-46.7-566,22-75.5,23.3-118.5,45.9-162,64-48.6,20.2-404.7,128-784,0C355.2,97.7,341.6,78.3,235,50,86.6,10.6-41.8,6.9-127,10"></path></g>
+                                <g class="b"><path class="d" d="M1979,462-155,446V106C251.8,20.2,576.6,15.9,805,30c167.4,10.3,322.3,32.9,680,56,207,13.4,378,20.3,494,24"></path></g>
+                                <g class="b"><path class="d" d="M1998,484H-243V100c445.8,26.8,794.2-4.1,1035-39,141-20.4,231.1-40.1,378-45,349.6-11.6,636.7,73.8,828,150"></path></g>
+                            </svg>
+                            <div id="scroll-container" class="p-0 text-muted m-0">
+                              <div id="scroll-text" style="font-family: fantasy; font-size: 9em; opacity: 0.5; white-space: nowrap;">EAST HOUSE RESOURCES SDN. BHD.<div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <header class="page-header page-header-dark bg-img-cover py-10" style="min-height: 720px;" id="carou">
+                        <div class="my-15 py-lg-10"></div>
+                        <div class="svg-border-rounded text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144.54 17.34" preserveAspectRatio="none" fill="currentColor"><path d="M144.54,17.34H0V0H144.54ZM0,0S32.36,17.34,72.27,17.34,144.54,0,144.54,0"></path></svg>
+                        </div>
+                    </header>
+
+                    <!-- about -->
+                    <section class="bg-white py-10" id="about">
+                        <div class="container">
+                            <div class="row">
+
+                                <div class="col-lg-12 mb-5 mb-lg-0">
+                                <div class="owl-carousel owl-theme hero-slider">
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/1.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/2.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/3.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/4.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/5.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/6.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/7.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/8.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/9.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slide" style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/img/works/10.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12 text-center text-white">
+                                                    <h1 class="display-1 text-white">AGRONETICS</h1>
+                                                    <h2 class="text-white text-uppercase my-4">LETS FUTURIZE GROWTH</h2>
+                                                    <a href="https://wa.me/60176454151" class="btn btn-brand" target="_blank">Get Started</a>
+                                                    <a href="#works" class="btn btn-outline-light ms-3">Our Works</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                    <h1 class="mb-5" style="font-size: 3em;">COMPANY BACKGROUND</h1>
+                                    <p class="text-justify">
+                                        EAST HOUSE RESOURCES SDN BHD was incorporated in 2021 and located in Kuala Terengganu,
+                                        Terengganu. The company is wholly owned by Bumiputera and registered with Malaysia's Ministry
+                                        of Finance (MoF). The Company was formerly known as THE SEVENTEEN MEDIA SDN BHD,
+                                        established on 15 July 2019. With our experience and growth, it is now known as East House
+                                        Resources Sdn Bhd.
+                                    </p>
+                                    <p class="mb-5 text-justify">
+                                        The company is to engage in the business of research and development, additive manufacturing,
+                                        IoT development, robotic assembly, automation systems, maintenance, and the supply of goods
+                                        or services for all business sectors. It will also be involved in trading mechanical and electrical related products, as well as buying, selling, renting, and operating self-owned or leased real estate,
+                                        including land.
+                                    </p>
+                                </div>
+
+                                <div class="col-lg-6 mb-lg-0 divider-right" data-aos="fade">
+                                    <div class="testimonial p-lg-5">
+                                        <div class="testimonial-brand text-gray-600">
+                                            <h1><i class="fa fa-bullseye fa-2x"></i>&nbsp;&nbsp;<span>VISION</span></h1>
+                                        </div>
+                                        <p class="text-gray-800 text-justify">
+                                            Our organization will make an effort to find solutions related to mechanical,
+                                            electrical, and programming issues so that clients can raise their level of living and be
+                                            prepared to deal with difficulties posed by ever-more advanced technology.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6" data-aos="fade" data-aos-delay="100">
+                                    <div class="testimonial p-lg-5">
+                                        <div class="testimonial-brand text-gray-600">
+                                            <h1><i class="fa fa-hiking fa-2x"></i>&nbsp;&nbsp;<span>MISSION</span></h1>
+                                        </div>
+                                        <p class="text-gray-800 text-justify">
+                                            Enhancing people's lives using the most advanced technology.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-12 mb-lg-0 divider-top" data-aos="fade">
+                                    <div class="testimonial p-lg-5">
+                                        <div class="testimonial-brand text-gray-600">
+                                        <h1><i class="fa fa-crosshairs fa-2x"></i>&nbsp;&nbsp;<span>OBJECTIVE</span></h1>
+                                        </div>
+                                        <ul class="text-gray-800 text-justify">
+                                            <li>To develop and modify a new technology to make it easier for users.</li>
+                                            <li>
+                                                To conduct business that involves purchasing, selling, reselling, importing, exporting,
+                                                transporting, storing, developing, promoting, marketing, or providing, trading, or
+                                                dealing in any other manner with any type of goods in Malaysia or overseas on a
+                                                retail or wholesale basis.
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- services -->
+                    <section class="bg-img-cover overlay overlay-50 py-10" style='background-image: url("assets/img/oilrig_03.jpg")' id="services">
+                        <div class="container" >
+                            <div class="row justify-content-center">
+                                <div class="col-lg-12">
+                                    <div class="text-center">
+                                        <h1 class="text-2xl text-uppercase-expanded text-white mb-2">Services</h1>
+                                        <h3 class="text-muted mb-5">We offer a streamlined solution to address complex service-related challenges.</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-3 col-md-6 mb-5 d-lg-none" data-aos="fade-up">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_automation3_sq.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Automation System Design</h5>
+                                            <p class="card-text small text-justify">
+                                            We provide improvement of a change to system functionality or an expansion of
+                                            System functionality such as improvement of pump controller system, machine
+                                            controller, robotic process automation, and other available. The project we have
+                                            made improvements is the development of a pressure-based control for a variable
+                                            speed drive diesel engine-driven pump controller. Proportional control scheme were
+                                            chose as the control method to find the critical gain. The critical gain were then used
+                                            to compute the PID parameter. PID parameter were calculated using Ziegler-Nichols
+                                            Tuning Method.
+                                            </p>
+                                        </div></a>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="100">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_iot3_sq.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Internet of Things (IoT)</h5>
+                                            <p class="card-text small text-justify">
+                                                We implement the Internet of Things in our products and systems to enhance
+                                                efficiency, safety, and quality of life, driving innovation and creating new opportunities
+                                                across various industries. The world is becoming more convenient, whether you're
+                                                using Siri to find out when the movie starts, controlling your thermostat remotely
+                                                using your phone, or having sensors in the parking garage solve your parking issue.
+                                                This is due to the increasingly interconnected and intelligent nature of the technology
+                                                we develop. We are one of the companies that can provide an IoT Monitoring system.
+                                            </p>
+                                        </div></a>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="150">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_fabrication2_sq.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">2D/3D Design &amp; Fabrication</h5>
+                                            <p class="card-text small text-justify">
+                                            We have a diverse array of cutting-edge machines, including advanced milling
+                                            machines, state-of-the-art laser cutting machines, and precision machining machines,
+                                            all capable of producing a wide range of high-quality metal products at our disposal.
+                                            Utilizing these machines, we can manufacture an extensive variety of metals, tailored
+                                            to our clients' unique specifications and requirements. The product showcased here
+                                            is just one example of our exceptional manufacturing capabilities, which we have
+                                            successfully delivered to our clients in the past.
+                                            </p>
+                                        </div></a>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="200">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/secvice_industrialsupplies_sq.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Industrial Supplies</h5>
+                                            <p class="card-text small text-justify">
+                                                We provide the original spare parts from the manufacturers, complete with the
+                                                original packaging. These spare parts are sourced from the official supplier and
+                                                packaged by them as well. We also offer the most valued brands on the global market
+                                                to industrial operators. By organising numerous goods, we operate as a purchasing
+                                                agent for our customer. Spare parts, single machines, and equipment makers. We
+                                                work as a sales and export service provider. Our service includes the entire export
+                                                process.
+                                            </p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="250">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_construction_sq.jpeg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Construction</h5>
+                                            <p class="card-text small text-justify">
+                                                We provide construction services, which are important for economic growth,
+                                                infrastructure development, housing, innovation, urbanization, environmental
+                                                sustainability, safety, and overall societal progress. Our expertise encompasses a wide
+                                                range of projects, from residential and commercial buildings to critical infrastructure,
+                                                ensuring that communities thrive and flourish with the infrastructure they need, all
+                                                while adhering to the highest standards of quality and safety.
+                                            </p>
+                                        </div></a>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="300">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_consultation.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Consultation &amp; Training</h5>
+                                            <p class="card-text small text-justify">
+                                                We provide a diverse range of advanced Industry 4.0 consulting and training services.
+                                                Collaborating with clients and local partners, we offer installation solutions for
+                                                industrial equipment, overseeing the entire process from setup to commissioning. Our
+                                                services encompass transportation and logistics insurance at no extra cost, facilitating
+                                                secure and efficient shipment. With our logistics proficiency, we effectively connect
+                                                sellers and buyers, ensuring swift and protected delivery by air, sea, train, or road.
+                                            </p>
+                                        </div></a>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-5 d-lg-none" data-aos="fade-up" data-aos-delay="350">
+                                    <a class="card text-center text-decoration-none h-100 lift" href="#!"><div class="card-body py-5">
+                                            <div class="icon-stack icon-stack-xl bg-green-soft text-green my-4">
+                                              <img src="assets/img/service_machinelearning_sq.jpg" style="width: 150px; height: 150px; background: cover; border-radius: 100px;"/>
+                                            </div>
+                                            <h5 class="my-3">Machine Deep Learning</h5>
+                                            <p class="card-text small text-justify">
+                                                We offer machine deep learning, crucial for data analysis, automation, enhanced
+                                                decision-making, security, scientific progress, and innovation across industries. By
+                                                integrating it into our services, we empower businesses with insights into customer
+                                                behavior and complex patterns, enabling informed decisions and innovation. This
+                                                technology is pivotal for creating and refining products using vast datasets. Through
+                                                these capabilities, we help businesses adapt effectively and thrive in a dynamic market
+                                                landscape.
+                                            </p>
+                                        </div></a>
+                                </div>
+                            </div>
+
+                            <div class="row mt-5">
+                                <div class="col-md-6 col-xl-4 mb-5 mt-n5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_automation3_sq.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We provide improvement of a change to system functionality or an expansion of
+                                                System functionality such as improvement of pump controller system, machine
+                                                controller, robotic process automation, and other available. The project we have
+                                                made improvements is the development of a pressure-based control for a variable
+                                                speed drive diesel engine-driven pump controller. Proportional control scheme were
+                                                chose as the control method to find the critical gain. The critical gain were then used
+                                                to compute the PID parameter. PID parameter were calculated using Ziegler-Nichols
+                                                Tuning Method.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Automation System Design</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-xl-4 mb-5 mt-n5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_iot3_sq.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We implement the Internet of Things in our products and systems to enhance
+                                                efficiency, safety, and quality of life, driving innovation and creating new opportunities
+                                                across various industries. The world is becoming more convenient, whether you're
+                                                using Siri to find out when the movie starts, controlling your thermostat remotely
+                                                using your phone, or having sensors in the parking garage solve your parking issue.
+                                                This is due to the increasingly interconnected and intelligent nature of the technology
+                                                we develop. We are one of the companies that can provide an IoT Monitoring system.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Internet of Things (IoT)</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-xl-4 mb-5 mt-n5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_fabrication2_sq.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We have a diverse array of cutting-edge machines, including advanced milling
+                                                machines, state-of-the-art laser cutting machines, and precision machining machines,
+                                                all capable of producing a wide range of high-quality metal products at our disposal.
+                                                Utilizing these machines, we can manufacture an extensive variety of metals, tailored
+                                                to our clients' unique specifications and requirements. The product showcased here
+                                                is just one example of our exceptional manufacturing capabilities, which we have
+                                                successfully delivered to our clients in the past.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">2D/3D Design &amp; Fabrication</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-xl-4 mb-5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/secvice_industrialsupplies_sq.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We provide the original spare parts from the manufacturers, complete with the
+                                                original packaging. These spare parts are sourced from the official supplier and
+                                                packaged by them as well. We also offer the most valued brands on the global market
+                                                to industrial operators. By organising numerous goods, we operate as a purchasing
+                                                agent for our customer. Spare parts, single machines, and equipment makers. We
+                                                work as a sales and export service provider. Our service includes the entire export
+                                                process.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Industrial Supplies</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-xl-4 mb-5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_construction_sq.jpeg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We provide construction services, which are important for economic growth,
+                                            infrastructure development, housing, innovation, urbanization, environmental
+                                            sustainability, safety, and overall societal progress. Our expertise encompasses a wide
+                                            range of projects, from residential and commercial buildings to critical infrastructure,
+                                            ensuring that communities thrive and flourish with the infrastructure they need, all
+                                            while adhering to the highest standards of quality and safety.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Industrial Construction</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-xl-4 mb-5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_consultation.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We provide a diverse range of advanced Industry 4.0 consulting and training services.
+                                                Collaborating with clients and local partners, we offer installation solutions for
+                                                industrial equipment, overseeing the entire process from setup to commissioning. Our
+                                                services encompass transportation and logistics insurance at no extra cost, facilitating
+                                                secure and efficient shipment. With our logistics proficiency, we effectively connect
+                                                sellers and buyers, ensuring swift and protected delivery by air, sea, train, or road.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Consultation &amp; Training</h6></div>
+                                    </div>
+                                </div>
+
+                                <div class="col-xl-4"></div>
+                                <div class="col-md-6 col-xl-4 mb-5 d-none d-lg-block">
+                                    <div class="card card-portfolio h-100" href="#!">
+                                        <img class="card-img-top" src="assets/img/service_machinelearning_sq.jpg" alt="..." />
+                                        <div class="card-body">
+                                            <div class="card-title text-justify" style="font-size: 0.75em; font-family: arial; text-transform: none;">
+                                                We offer machine deep learning, crucial for data analysis, automation, enhanced
+                                                decision-making, security, scientific progress, and innovation across industries. By
+                                                integrating it into our services, we empower businesses with insights into customer
+                                                behavior and complex patterns, enabling informed decisions and innovation. This
+                                                technology is pivotal for creating and refining products using vast datasets. Through
+                                                these capabilities, we help businesses adapt effectively and thrive in a dynamic market
+                                                landscape.
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center"><h6 class="card-title mb-0">Machine Deep Learning</h6></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- products -->
+                    <section class="bg-white py-10" id="products">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-12">
+                                    <div class="text-center">
+                                        <h1 class="text-2xl text-uppercase-expanded text-primary mb-2">Products</h1>
+                                        <h3 class="text-muted mb-5">While our services excel at addressing complex challenges, let's now shift our focus to the impressive array of products we have to offer.</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-lg-6" data-aos="fade-up">
+                                  <iframe style="width: 100%; height: 300px;" class="responsive-iframe" src="https://www.youtube.com/embed/kmT7PCA8cLY" title="EAST" allowfullscreen></iframe>
+                                </div>
+                                <div class="col-lg-6" data-aos="fade-up">
+                                  <iframe style="width: 100%; height: 300px;" class="responsive-iframe" src="https://www.youtube.com/embed/TetOdmJr7PE" title="EAST" allowfullscreen></iframe>
+                                </div>
+                                <div class="col-lg-6" data-aos="fade-up">
+                                  <iframe style="width: 100%; height: 300px;" class="responsive-iframe" src="https://www.youtube.com/embed/bFSv83vJYhA" title="EAST" allowfullscreen></iframe>
+                                </div>
+                                <div class="col-lg-6" data-aos="fade-up">
+                                  <iframe style="width: 100%; height: 300px;" class="responsive-iframe" src="https://www.youtube.com/embed/-d4hA_vVjio" title="EAST" allowfullscreen></iframe>
+                                </div>
+                                <div class="col-lg-3"></div>
+                                <div class="col-lg-6" data-aos="fade-up">
+                                  <iframe style="width: 100%; height: 300px;" class="responsive-iframe" src="https://www.youtube.com/embed/pcH5x0T83X0" title="EAST" allowfullscreen></iframe>
+                                </div>
+                                <div class="col-lg-3"></div>
+
+                                <div class="col-lg-12 mt-10 mb-3">
+                                    <div class="text-center">
+                                      <h3 class="text-primary">SHOWCASE OF OUR ACCOMPLISHED PRODUCTS</h3>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-12">
+                                  <div id="projects-slider3" class="owl-theme owl-carousel">
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/1.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/2.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/3.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/4.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/5.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/6.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/7.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/8.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/9.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/10.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/11.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/12.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/13.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/14.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/15.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/16.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/17.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/18.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/19.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/20.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/21.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/22.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/22a.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/23.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/24.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/25.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/26.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/27.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/28.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/29.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/30.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/31.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/32.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/33.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/34.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/products/35.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Products Showcase</h6></div>
+                                    </div>
+                                  </div>
+                                </div>
+
+                                <div class="col-lg-12 my-5">
+                                  <div class="text-center">
+                                    <h5 class="text-dark mb-3">Refer the product datasheet for more information</h5>
+                                    <a class="btn-dark btn rounded-pill px-4 ml-lg-4 mb-3" href="MSSQ_Monitoring_System.pdf" download style="font-size: 0.8em">
+                                      MSSQ Monitoring System Datasheet <i class="fa fa-download"></i>
+                                    </a>
+                                    <a class="btn-dark btn rounded-pill px-4 ml-lg-4 mb-3" href="Gas_Detector_Casing.pdf" download style="font-size: 0.8em">
+                                    Gas Detector Casing Datasheet <i class="fa fa-download"></i>
+                                    </a>
+                                  </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- works -->
+                    <style>
+                      .project {
+                        position: relative;
+                        overflow: hidden;
+                        z-index: 2;
+                      }
+
+                      .project h6 {
+                          font-weight: 400;
+                      }
+
+                      .project h6::before {
+                          content: "";
+                          height: 2px;
+                          width: 30px;
+                          display: inline-block;
+                          background: var(--brand);
+                          vertical-align: middle;
+                          margin-right: 10px;
+                      }
+
+                      .project .overlay {
+                          width: 100%;
+                          height: 120px;
+                          position: absolute;
+                          bottom: 0;
+                          left: 0;
+                          background: linear-gradient(180deg, rgba(255, 76, 41, 0) 0%, var(--dark) 100%);
+                      }
+
+                      .project .content {
+                          position: absolute;
+                          left: 10%;
+                          bottom: 10%
+                      }
+
+                      .project h2,
+                      .project h6 {
+                          color: #fff;
+                      }
+                    </style>
+                    <section class="bg-light py-10" id="works">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-12">
+                                    <div class="text-center">
+                                        <h1 class="text-2xl text-uppercase-expanded text-primary mb-2">Works</h1>
+                                        <h3 class="text-muted mb-5">Showcase of our accomplished projects.</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                  <div id="projects-slider2" class="owl-theme owl-carousel">
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/1.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/2.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/3.jpeg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/4.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/5.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/6.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/7.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/8.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/8a.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/8b.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/8c.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/8d.JPG" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/9.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/10.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/11.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/12.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/13.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/14.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/15.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/16.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/17.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/18.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/19.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/20.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/21.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/22.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/23.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/24.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/25.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/26.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/27.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/28.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/29.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/30.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/31.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/32.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/33.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/34.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/35.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/36.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/37.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                    <div class="project" style="max-height: 600px; ">
+                                        <div class="overlay"></div>
+                                        <div class="image-container" style="max-height: 450px; overflow: hidden; display: inline-block;">
+                                            <img src="assets/img/works/38.jpg" alt="" style="height: 100%;">
+                                        </div>
+                                        <div class="content"><h2>EAST</h2><h6>Works Showcase</h6></div>
+                                    </div>
+                                  </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- team -->
+                    <section class="bg-white" id="team">
+                        <div class="container pt-10">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-12">
+                                    <div class="text-center">
+                                        <h1 class="text-2xl text-uppercase-expanded text-primary mb-2">Team</h1>
+                                        <h3 class="text-muted mb-5">Our team is composed of highly skilled professionals who bring diverse expertise and a shared commitment to excellence.</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="row">
+                                <div class="col-lg-12 mb-3 text-center">
+                                    <h1 class="text-uppercase-expanded text-muted mb-2">Our Greatest Team</h1>
+                                </div>
+
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:azizatulasma@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/azizatul.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Azizatul Asma</h5>
+                                                    <p class="card-text text-gray-600">Chief Executive Officer</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> azizatulasma@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:qhushairy@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/syafiq.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Syafiq Qhushairy</h5>
+                                                    <p class="card-text text-gray-600">Project Coordinator</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> qhushairy@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:johariismail@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/johari.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Johari Ismail</h5>
+                                                    <p class="card-text text-gray-600">Financial &amp; Account</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> johariismail@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:syahirah@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/syahirah.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Nur Syahirah</h5>
+                                                    <p class="card-text text-gray-600">Administration</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> syahirah@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:shakila@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/shakila.jpg" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Nur Wani Shakila</h5>
+                                                    <p class="card-text text-gray-600">Purchasing &amp; Human Resources</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> shakila@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:fahmin@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/fahmin.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Muhammad Fahmin<br>Ikwan</h5>
+                                                    <p class="card-text text-gray-600">Fabrication and Design</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> fahmin@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:ariefuddin@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/arief.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Muhammad<br>Ariefuddin</h5>
+                                                    <p class="card-text text-gray-600">Electrical and<br>Programming</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> ariefuddin@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:syafiqah@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/iqa.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Nurul Syafiqah</h5>
+                                                    <p class="card-text text-gray-600">UI/UX Developer</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> syafiqah@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-3 mb-3"></div>
+                                <div class="col-lg-6 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="mailto:aiman@easthouseresources.com.my">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/aiman.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Muhammad Fakrul Aiman</h5>
+                                                    <p class="card-text text-gray-600">Project Engineer</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer text-center">
+                                            <small class="text-muted" style="font-size: 0.75em"><i class="fa fa-envelope"></i> aiman@easthouseresources.com.my</small>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="row">
+                                <div class="col-lg-12 mb-3 text-center">
+                                    <h1 class="text-uppercase-expanded text-muted mb-2">Our Greatest Trainee</h1>
+                                </div>
+                                <div class="col-lg-4 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="#!">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/ilyas.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Ilyas Hakim</h5>
+                                                    <p class="card-text text-gray-600">Mechanical Trainee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-4 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="#!">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/irfan.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Muhammad Irfan</h5>
+                                                    <p class="card-text text-gray-600">Programming Trainee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-4 mb-3">
+                                    <a class="card text-decoration-none h-100 lift" href="#!">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center">
+                                                <div class="icon-stack icon-stack-xl bg-primary text-white flex-shrink-0">
+                                                    <img src="assets/img/team/akmal.png" style="width: 100px; height: 100px; background: cover; border-radius: 100px;"/>
+                                                </div>
+                                                <div class="ml-4">
+                                                    <h5 class="text-primary">Muhammad Akmal</h5>
+                                                    <p class="card-text text-gray-600">Mechanical Trainee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="svg-border-rounded text-light">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144.54 17.34" preserveAspectRatio="none" fill="currentColor"><path d="M144.54,17.34H0V0H144.54ZM0,0S32.36,17.34,72.27,17.34,144.54,0,144.54,0"></path></svg>
+                        </div>
+                        <br><br><br>
+                    </section>
+
+                    <!-- clients -->
+                    <section class="bg-light py-10">
+                        <div class="container">
+                            <div class="row justify-content-center pb-10">
+                                <div class="col-lg-12">
+                                    <div class="text-center">
+                                        <h1 class="text-2xl text-uppercase-expanded text-dark mb-2">Some of Our Reputable Clients</h1>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row brands text-gray-500 align-items-center mb-5">
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center mb-5 mb-lg-0">
+                                    <img class="" src="assets/img/clients/perkeso.png" alt="PERKESO" title="PERKESO" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center mb-5 mb-sm-0">
+                                    <img class="" src="assets/img/clients/istananegara.png" alt="Istana Negara" title="Istana Negara" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center">
+                                    <img class="" src="assets/img/clients/petronas.png" alt="Petronas" title="Petronas" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center mb-5 mb-lg-0">
+                                    <img class="" src="assets/img/clients/simedarby.png" alt="Sime Darby Plantation" title="Sime Darby Plantation" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center mb-5 mb-lg-0">
+                                    <img class="" src="assets/img/clients/umpsa.png" alt="Universiti Malaysia Pahang Sultan Abdullah" title="Universiti Malaysia Pahang Al-Sultan Abdullah" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-2 d-flex justify-content-center">
+                                    <img class="" src="assets/img/clients/seradarealty.jpg" alt="Serada Realty" title="Serada Realty" style="width: 128px; max-height: 100px;"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
                 </main>
             </div>
-            <?php include_once "view/layout/footer.php"; ?>
+
+            <!-- footer -->
+            <div id="layoutDefault_footer">
+                <footer class="footer pt-10 pb-5 mt-auto footer-light text-white" id="contact" style="background-color: #E0FFFF;">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 mb-5">
+                                <h1 class="text-center text-primary">CONTACT US</h1>
+                                <br>
+                                <div class="footer-brand text-center text-dark">
+                                    <img src="assets/img/logo.png" alt="East House Resources Sdn. Bhd." style="width: 150px; height: 46px"/>
+                                    <br>East House Resources Sdn. Bhd.<br>(1334288-V)
+                                </div>
+                                <div class="icon-list-social mb-5 d-none">
+                                    <a class="icon-list-social-link" href="javascript:void(0);"><i class="fab fa-instagram"></i></a><a class="icon-list-social-link" href="javascript:void(0);"><i class="fab fa-facebook"></i></a><a class="icon-list-social-link" href="javascript:void(0);"><i class="fab fa-github"></i></a><a class="icon-list-social-link" href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                            <div class="col-lg-9">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 mb-5 mb-lg-0">
+                                        <div class="text-uppercase-expanded text-sm mb-4 text-primary">Headquarters</div>
+                                        <div class="text-dark mb-3 text-justify"><i class="fa fa-building"></i> No. 4, Tingkat Satu, WISMA ARMON, Jalan Kamaruddin, 20400 Kuala Terengganu, Malaysia</div>
+                                        <div class="text-dark mb-3"><i class="fa fa-phone"></i> Office: +609 622 6518 / +609 6221530 / +609 6232587</div>
+                                        <div class="text-dark mb-3"><i class="fa fa-phone"></i> H/P: <a href="https://wa.me/60199848404" target="_blank">+60 199848404</a></div>
+                                        <div class="text-dark mb-3"><i class="fa fa-envelope"></i> Email:
+                                            <br>
+                                            <a href="mailto:general@easthouseresources.com.my">general@easthouseresources.com.my</a>
+                                            <br>
+                                            <a href="mailto:general.17.media@gmail.com">general.17.media@gmail.com</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 mb-5 mb-lg-0">
+                                        <div class="text-uppercase-expanded text-sm mb-4 text-primary">Sales Office</div>
+                                        <div class="text-dark mb-3 text-justify"><i class="fa fa-building"></i> 10, Jalan Excella 2, Off Jalan Ampang Putra, Taman Ampang Hilir, 55100 Kuala Lumpur, Malaysia</div>
+                                        <div class="text-dark mb-3"><i class="fa fa-phone"></i>  Office: +603 42785171 / +603 42786171</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr/>
+                    </div>
+                </footer>
+                <footer class="footer mt-auto py-3 footer-light text-white bg-dark">
+                    <div class="container">
+                        <div class="row align-items-center bg-dark">
+                            <div class="col-md-6 small">Copyright &copy; East House Resources Sdn. Bhd. 2023</div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
         </div>
         <script src="https://code.jquery.com/jquery-3.4.1.min.js" crossorigin="anonymous"></script>
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
